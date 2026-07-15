@@ -1,11 +1,9 @@
-Chat with PDF using RAG
+**Chat with PDF using RAG**
 
-Description
-
+Description:
 Developed a Retrieval-Augmented Generation (RAG) application that allows users to upload one or more PDF documents and ask natural language questions. The application extracts text, creates semantic embeddings, stores them in a FAISS vector database, retrieves relevant document chunks, and generates context-aware answers using Llama 3.1 through the Groq API.
 
-Technologies
-
+**Technologies**:
 Python
 Streamlit
 LangChain
@@ -15,8 +13,7 @@ Hugging Face Embeddings
 FAISS
 pdfminer
 
-Features
-
+**Features**:
 Upload multiple PDFs
 Automatic text extraction
 Text chunking
