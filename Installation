@@ -1,0 +1,12 @@
+Clone the repository:
+
+git clone https://github.com/Udaykiran2252/CHAT-WITH-PDF-USING-RAG-PIPELINE-
+cd Chat-with-PDF-RAG
+
+Install the required packages:
+
+pip install -r requirements.txt
+
+Run the application:
+
+streamlit run app.py

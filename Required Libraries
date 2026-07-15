@@ -1,0 +1,8 @@
+streamlit
+langchain
+langchain-groq
+sentence-transformers
+faiss-cpu
+pdfminer.six
+transformers
+torch
